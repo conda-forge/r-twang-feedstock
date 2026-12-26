@@ -3,7 +3,7 @@
 
 package:
   name: r-twang
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 0efdec4fb71c5280e80feef9c85047227bb53f6dcd7334ad45a122d90d28886a
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
